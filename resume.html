@@ -1,0 +1,624 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume | Bhumikaba Jadeja</title>
+
+<style>
+:root {
+    --navy: #14243b;
+    --blue: #2563eb;
+    --cyan: #38bdf8;
+    --ink: #243247;
+    --muted: #64748b;
+    --line: #dbe5f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #eaf0f7;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--ink);
+    line-height: 1.48;
+    padding: 28px;
+}
+
+.actions {
+    max-width: 900px;
+    margin: 0 auto 16px;
+    text-align: right;
+}
+
+.actions button {
+    border: 0;
+    border-radius: 9px;
+    padding: 12px 18px;
+    background: var(--navy);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.actions button:hover {
+    background: var(--blue);
+}
+
+.resume {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    box-shadow: 0 18px 55px rgba(20,36,59,.14);
+    display: grid;
+    grid-template-columns: 290px 1fr;
+    min-height: 1120px;
+}
+
+/* LEFT SIDEBAR */
+
+aside {
+    background: linear-gradient(
+        160deg,
+        #14243b,
+        #1e3a5f,
+        #155e75
+    );
+    color: white;
+    padding: 38px 28px;
+}
+
+.monogram {
+    width: 76px;
+    height: 76px;
+    border: 2px solid white;
+    border-radius: 22px;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    background: rgba(255,255,255,.08);
+}
+
+aside h2 {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #7dd3fc;
+    margin: 30px 0 12px;
+}
+
+aside p,
+aside li {
+    font-size: 13px;
+    color: #e2e8f0;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+aside ul {
+    padding-left: 17px;
+    margin: 0;
+}
+
+.contact-item {
+    margin-bottom: 12px;
+}
+
+.contact-item strong {
+    display: block;
+    color: white;
+    font-size: 11px;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+
+/* MAIN CONTENT */
+
+main {
+    padding: 42px;
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+h1 {
+    font-size: 37px;
+    line-height: 1.08;
+    color: var(--navy);
+    margin: 0;
+}
+
+.role {
+    font-size: 15px;
+    color: var(--blue);
+    font-weight: bold;
+    margin: 10px 0 19px;
+}
+
+.intro {
+    font-size: 13.5px;
+    color: #526176;
+    margin-bottom: 25px;
+}
+
+.section {
+    margin-top: 25px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 13px;
+    color: var(--navy);
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+}
+
+.section-title::after {
+    content: "";
+    height: 1px;
+    background: var(--line);
+    flex: 1;
+}
+
+.entry {
+    margin-bottom: 15px;
+}
+
+.entry-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: baseline;
+}
+
+.entry h3 {
+    font-size: 14px;
+    color: #1e3a5f;
+    margin: 0;
+}
+
+.date {
+    font-size: 11px;
+    color: var(--blue);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.sub {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 3px 0 5px;
+}
+
+.entry p {
+    font-size: 12.5px;
+    margin: 4px 0;
+    color: #526176;
+}
+
+.entry ul {
+    margin: 5px 0 0;
+    padding-left: 17px;
+    color: #526176;
+    font-size: 12.5px;
+}
+
+.entry li {
+    margin: 3px 0;
+}
+
+/* SKILLS */
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px 16px;
+}
+
+.skill {
+    font-size: 12.5px;
+    color: #526176;
+}
+
+.skill b {
+    display: block;
+    color: #1e3a5f;
+    font-size: 12px;
+    margin-bottom: 2px;
+}
+
+.pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 8px;
+}
+
+.pill {
+    font-size: 10.5px;
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+.note {
+    font-size: 10px;
+    color: #94a3b8;
+    margin-top: 26px;
+}
+
+/* EDITABLE DETAILS */
+
+[contenteditable="true"] {
+    outline: none;
+    border-radius: 3px;
+}
+
+[contenteditable="true"]:focus {
+    background: #eff6ff;
+    box-shadow: 0 0 0 2px #93c5fd;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:700px) {
+    body {
+        padding: 10px;
+    }
+
+    .resume {
+        grid-template-columns: 1fr;
+    }
+
+    aside {
+        padding: 28px;
+    }
+
+    main {
+        padding: 28px;
+    }
+
+    h1 {
+        font-size: 31px;
+    }
+}
+
+/* PRINT DESIGN */
+
+@media print {
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .actions {
+        display: none;
+    }
+
+    .resume {
+        max-width: none;
+        box-shadow: none;
+        min-height: 0;
+        grid-template-columns: 28% 72%;
+    }
+
+    aside {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    main {
+        padding: 34px 36px;
+    }
+
+    .pill {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="actions">
+    <button onclick="window.print()">
+        Print / Save as PDF
+    </button>
+</div>
+
+<div class="resume">
+
+<!-- LEFT SIDEBAR -->
+
+<aside>
+
+    <div class="monogram">BJ</div>
+
+    <h2>Contact</h2>
+
+    <div class="contact-item">
+        <strong>Phone</strong>
+        <p contenteditable="true">Add your phone number</p>
+    </div>
+
+    <div class="contact-item">
+        <strong>Email</strong>
+        <p contenteditable="true">Add your email address</p>
+    </div>
+
+    <div class="contact-item">
+        <strong>Location</strong>
+        <p contenteditable="true">
+            Bhavnagar, Gujarat, India
+        </p>
+    </div>
+
+    <div class="contact-item">
+        <strong>LinkedIn / GitHub</strong>
+        <p contenteditable="true">
+            Add your profile links
+        </p>
+    </div>
+
+    <h2>Technical Skills</h2>
+
+    <ul>
+        <li>HTML5 & CSS3</li>
+        <li>JavaScript</li>
+        <li>PHP (Core PHP)</li>
+        <li>MySQL & SQL</li>
+        <li>C & C++</li>
+        <li>Core Java</li>
+        <li>Oracle SQL</li>
+    </ul>
+
+    <h2>Tools</h2>
+
+    <ul>
+        <li>Visual Studio Code</li>
+        <li>XAMPP</li>
+        <li>Git & GitHub</li>
+    </ul>
+
+    <h2>Strengths</h2>
+
+    <ul>
+        <li>Willingness to learn</li>
+        <li>Problem-solving mindset</li>
+        <li>Team collaboration</li>
+        <li>Attention to detail</li>
+    </ul>
+
+    <h2>Languages</h2>
+
+    <p contenteditable="true">
+        Gujarati · Hindi · English
+    </p>
+
+</aside>
+
+<!-- RIGHT MAIN CONTENT -->
+
+<main>
+
+    <div class="eyebrow">
+        Computer Applications · Fresher
+    </div>
+
+    <h1>Bhumikaba Jadeja</h1>
+
+    <div class="role">
+        BCA Student | Aspiring Web Developer
+    </div>
+
+    <p class="intro">
+        Motivated Bachelor of Computer Applications student
+        with an academic foundation in programming, databases
+        and web development. Interested in building practical,
+        user-friendly web applications and strengthening
+        development skills through hands-on projects and
+        real-world learning.
+    </p>
+
+    <!-- EDUCATION -->
+
+    <section class="section">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="entry">
+
+            <div class="entry-head">
+                <h3>
+                    Bachelor of Computer Applications (BCA)
+                </h3>
+
+                <span class="date">2024–2027*</span>
+            </div>
+
+            <div class="sub" contenteditable="true">
+                Nandkunvarba Mahila College · University details can be added
+            </div>
+
+            <p><b>Current CGPA:</b> 8.75</p>
+
+            <p class="sub">
+                *Edit the study period if your official admission year differs.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section class="section">
+
+        <h2 class="section-title">Projects</h2>
+
+        <div class="entry">
+
+            <div class="entry-head">
+                <h3>
+                    HostelHub — Hostel Management System
+                </h3>
+
+                <span class="date">Academic Project</span>
+            </div>
+
+            <div class="sub">
+                Core PHP · MySQL · HTML · CSS · JavaScript
+            </div>
+
+            <ul>
+                <li>
+                    Designed a web-based concept to organize
+                    hostel-related information and management activities.
+                </li>
+
+                <li>
+                    Working with database connectivity and front-end
+                    pages as part of the project development process.
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="entry">
+
+            <div class="entry-head">
+                <h3>
+                    SMARTGATE AI — Digital College Gate Pass
+                </h3>
+
+                <span class="date">Tech Fest Project</span>
+            </div>
+
+            <div class="sub">
+                HTML5 · CSS3 · JavaScript
+            </div>
+
+            <ul>
+                <li>
+                    Created a smart-campus gate pass website concept
+                    for student requests and parent permission workflows.
+                </li>
+
+                <li>
+                    Focused on a clear dashboard interface and
+                    responsive visual design.
+                </li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- TECHNICAL KNOWLEDGE -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Technical Knowledge
+        </h2>
+
+        <div class="skill-grid">
+
+            <div class="skill">
+                <b>Web Development</b>
+                HTML structure, CSS styling,
+                JavaScript basics and PHP fundamentals.
+            </div>
+
+            <div class="skill">
+                <b>Programming</b>
+                Foundational programming concepts
+                using C, C++ and Java.
+            </div>
+
+            <div class="skill">
+                <b>Database</b>
+                SQL queries, Oracle SQL
+                and MySQL database concepts.
+            </div>
+
+            <div class="skill">
+                <b>Development Setup</b>
+                Local web development using XAMPP
+                and code editing in VS Code.
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AREAS OF INTEREST -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Areas of Interest
+        </h2>
+
+        <div class="pill-row">
+
+            <span class="pill">Web Development</span>
+
+            <span class="pill">PHP Development</span>
+
+            <span class="pill">Database Management</span>
+
+            <span class="pill">UI Design</span>
+
+        </div>
+
+    </section>
+
+    <!-- CAREER OBJECTIVE -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Career Objective
+        </h2>
+
+        <p class="intro" style="margin-bottom:0">
+
+            To begin my career in the IT field in an environment
+            where I can apply my programming and web development
+            knowledge, learn from experienced professionals,
+            and contribute to useful software projects.
+
+        </p>
+
+    </section>
+
+    <p class="note">
+        Tip: Click any placeholder text to edit it in your browser.
+        Use Print / Save as PDF to export your resume.
+    </p>
+
+</main>
+
+</div>
+
+</body>
+</html>
