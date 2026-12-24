@@ -1,0 +1,456 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Explore Dwarka - Tourism Guide</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f9fb;
+    color: #243746;
+}
+
+header {
+    background: #073b59;
+    color: white;
+    text-align: center;
+    padding: 28px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 5px;
+}
+
+nav {
+    background: #e9b65b;
+    text-align: center;
+    padding: 16px;
+}
+
+nav a {
+    color: #12394c;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+marquee {
+    background: #dff2f5;
+    color: #07516b;
+    padding: 13px;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(#0006, #0007),
+    url("https://s7ap1.scene7.com/is/image/incredibleindia/gomti-ghat-dwarka-city-hero?qlt=82&ts=1726734745931");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 42px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+section {
+    padding: 35px 25px;
+}
+
+.heading {
+    text-align: center;
+    color: #07516b;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.places {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #0002;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.card h3 {
+    color: #07516b;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.food-section {
+    background: #e5f1f2;
+}
+
+.food-card {
+    background: white;
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.food-card h3 {
+    color: #a05a20;
+    font-size: 21px;
+}
+
+.food-card p {
+    line-height: 1.7;
+}
+
+.tag {
+    display: inline-block;
+    background: #fff0d4;
+    color: #8a4c13;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+footer {
+    background: #073b59;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+@media(max-width: 700px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <h1>EXPLORE DWARKA</h1>
+    <p>Discover the Divine Beauty of Gujarat</p>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#places">Places to Visit</a>
+    <a href="#food">Best Food</a>
+    <a href="#gallery">Gallery</a>
+</nav>
+
+<!-- MARQUEE -->
+
+<marquee>
+    Welcome to Dwarka Tourism! Explore Beautiful Places,
+    Enjoy Delicious Food and Experience the Beauty of Gujarat!
+</marquee>
+
+<!-- HERO -->
+
+<div class="hero" id="home">
+
+    <h2>Welcome to Divine Dwarka</h2>
+
+    <p>
+        Explore the sacred city of Lord Krishna.
+        Discover beautiful temples, peaceful beaches
+        and delicious local food.
+    </p>
+
+</div>
+
+<!-- PLACES TO VISIT -->
+
+<section id="places">
+
+    <h2 class="heading">Famous Places to Visit in Dwarka</h2>
+
+    <div class="places">
+
+        <div class="card">
+
+            <img src="https://assets.simplotel.com/simplotel/image/upload/w_1200%2Ch_800%2Cf_auto%2Cq_80/dwarkadhish-lords-eco-inn/DWARKADHISH_TEMPLE_b9c0695c"
+            alt="Dwarkadhish Temple">
+
+            <div class="card-content">
+                <h3>1. Dwarkadhish Temple</h3>
+
+                <p>
+                    Dwarkadhish Temple is a famous Hindu temple
+                    dedicated to Lord Krishna. It is also known
+                    as Jagat Mandir and is the main attraction
+                    of Dwarka.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://s7ap1.scene7.com/is/image/incredibleindia/gomti-ghat-dwarka-city-hero?qlt=82&ts=1726734745931"
+            alt="Gomti Ghat">
+
+            <div class="card-content">
+                <h3>2. Gomti Ghat</h3>
+
+                <p>
+                    Gomti Ghat is a peaceful riverside place
+                    near Dwarkadhish Temple. Visitors enjoy
+                    beautiful water views and its spiritual
+                    atmosphere.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://d3fphkxyf5o5bm.cloudfront.net/image-resize/format%3Dwebp%2Cw%3D1200/QwRY54Li1HMwD7oNfpAELuojudgArPAa7Wnm0WIPCQ"
+            alt="Bet Dwarka Temple">
+
+            <div class="card-content">
+                <h3>3. Bet Dwarka</h3>
+
+                <p>
+                    Bet Dwarka is an island associated with
+                    Lord Krishna. It is famous for its temples,
+                    beautiful coastal surroundings and
+                    spiritual importance.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://static.toiimg.com/photo/msid-108012226%2Cwidth-96%2Cheight-65.cms"
+            alt="Dwarka Beach">
+
+            <div class="card-content">
+                <h3>4. Dwarka Beach</h3>
+
+                <p>
+                    Dwarka Beach is a lovely coastal destination
+                    where visitors can enjoy sea views,
+                    fresh air and beautiful sunsets.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOD SECTION -->
+
+<section class="food-section" id="food">
+
+    <h2 class="heading">Best Food to Enjoy in Dwarka</h2>
+
+    <div class="places">
+
+        <!-- SAMOSA -->
+
+        <div class="food-card">
+
+            <img src="https://www.2statestiffin.com/cdn/shop/files/2s_samosa_main.png?v=1778093802&width=533"
+            alt="Golden crispy samosas">
+
+            <span class="tag">POPULAR SNACK</span>
+
+            <h3>1. Vakol's Samosa</h3>
+
+            <p>
+                Enjoy delicious crispy and golden samosas
+                with spicy potato filling. They are served
+                with tasty chutneys and make a perfect
+                evening snack.
+            </p>
+
+        </div>
+
+        <!-- RAGADA PANI PURI -->
+
+        <div class="food-card">
+
+            <img src="https://assets-jpcust.jwpsrv.com/thumbnails/wsfrao98-1920.jpg"
+            alt="Green ragada pani puri">
+
+            <span class="tag">STREET FOOD FAVOURITE</span>
+
+            <h3>2. Green Ragada Pani Puri</h3>
+
+            <p>
+                A delicious street food made with crispy
+                puris filled with ragada and served with
+                refreshing spicy green pani. Every bite
+                gives a burst of flavour.
+            </p>
+
+        </div>
+
+        <!-- SHREENATHJI THALI -->
+
+        <div class="food-card">
+
+            <img src="https://img3.restaurantguru.com/r08c-Shreenathji-Restaurant-design-2025-07.jpg"
+            alt="Shreenathji Gujarati restaurant">
+
+            <span class="tag">GUJARATI SPECIAL</span>
+
+            <h3>3. Shreenathji Gujarati Unlimited Thali</h3>
+
+            <p>
+                Enjoy a traditional unlimited Gujarati
+                thali with delicious sabji, dal, kadhi,
+                roti, rice and other traditional dishes.
+                A wonderful meal for Gujarati food lovers.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section id="gallery">
+
+    <h2 class="heading">Beautiful Memories of Dwarka</h2>
+
+    <div class="gallery">
+
+        <img src="https://assets.simplotel.com/simplotel/image/upload/w_1200%2Ch_800%2Cf_auto%2Cq_80/dwarkadhish-lords-eco-inn/DWARKADHISH_TEMPLE_b9c0695c"
+        alt="Dwarkadhish Temple">
+
+        <img src="https://s7ap1.scene7.com/is/image/incredibleindia/gomti-ghat-dwarka-city-hero?qlt=82&ts=1726734745931"
+        alt="Gomti Ghat">
+
+        <img src="https://d3fphkxyf5o5bm.cloudfront.net/image-resize/format%3Dwebp%2Cw%3D1200/QwRY54Li1HMwD7oNfpAELuojudgArPAa7Wnm0WIPCQ"
+        alt="Bet Dwarka Temple">
+
+        <img src="https://static.toiimg.com/photo/msid-108012226%2Cwidth-96%2Cheight-65.cms"
+        alt="Dwarka Beach">
+
+        <img src="https://www.2statestiffin.com/cdn/shop/files/2s_samosa_main.png?v=1778093802&width=533"
+        alt="Vakol's Samosa">
+
+        <img src="https://assets-jpcust.jwpsrv.com/thumbnails/wsfrao98-1920.jpg"
+        alt="Green Ragada Pani Puri">
+
+        <img src="https://mindtrip.ai/restaurants/79c7/99d1/e4d4/a9d2/9987/6391/1a38/4451"
+        alt="Gujarati Thali">
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>Explore Dwarka</h2>
+
+    <p>Discover | Travel | Enjoy</p>
+
+    <p>
+        Experience the Spiritual and Cultural
+        Beauty of Gujarat.
+    </p>
+
+    <p>© 2026 Dwarka Tourism | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
