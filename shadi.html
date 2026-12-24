@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shadi.com Registration</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff1f3;
+        }
+
+        header {
+            background: #a71945;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 35px;
+        }
+
+        header p {
+            margin-bottom: 0;
+        }
+
+        .container {
+            background: white;
+            width: 65%;
+            margin: 35px auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #d8b8c0;
+        }
+
+        h2 {
+            color: #a71945;
+            border-bottom: 2px solid #f2b7c6;
+            padding-bottom: 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #49313a;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            margin-top: 7px;
+            border: 1px solid #d8c2c9;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border: 2px solid #a71945;
+        }
+
+        .gender {
+            margin-top: 12px;
+        }
+
+        .gender input {
+            width: auto;
+        }
+
+        .gender label {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        button {
+            background: #a71945;
+            color: white;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            cursor: pointer;
+            margin-top: 25px;
+        }
+
+        button:hover {
+            background: #75102f;
+        }
+
+        footer {
+            background: #a71945;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media(max-width: 700px) {
+            .container {
+                width: 85%;
+                padding: 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SHADI.COM</h1>
+    <p>Find Your Perfect Life Partner ❤️</p>
+</header>
+
+<div class="container">
+
+    <h2>Registration Form</h2>
+
+    <form>
+
+        <h2>Personal Information</h2>
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Email Address:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Create password" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter mobile number" required>
+
+        <label>Date of Birth:</label>
+        <input type="date" required>
+
+        <label>Gender:</label>
+
+        <div class="gender">
+            <input type="radio" name="gender" value="Male" required>
+            <label>Male</label>
+
+            <input type="radio" name="gender" value="Female">
+            <label>Female</label>
+        </div>
+
+        <label>Marital Status:</label>
+        <select>
+            <option>Select Status</option>
+            <option>Never Married</option>
+            <option>Divorced</option>
+            <option>Widowed</option>
+        </select>
+
+        <label>Religion:</label>
+        <select>
+            <option>Select Religion</option>
+            <option>Hindu</option>
+            <option>Muslim</option>
+            <option>Christian</option>
+            <option>Sikh</option>
+            <option>Jain</option>
+            <option>Other</option>
+        </select>
+
+        <label>Mother Tongue:</label>
+        <select>
+            <option>Select Language</option>
+            <option>Gujarati</option>
+            <option>Hindi</option>
+            <option>English</option>
+            <option>Punjabi</option>
+            <option>Marathi</option>
+        </select>
+
+        <h2>Education & Career</h2>
+
+        <label>Highest Education:</label>
+        <input type="text" placeholder="Enter your qualification">
+
+        <label>Occupation:</label>
+        <select>
+            <option>Select Occupation</option>
+            <option>Student</option>
+            <option>Government Employee</option>
+            <option>Private Employee</option>
+            <option>Business</option>
+            <option>Doctor</option>
+            <option>Engineer</option>
+            <option>Other</option>
+        </select>
+
+        <label>Annual Income:</label>
+        <select>
+            <option>Select Income</option>
+            <option>Below 2 Lakh</option>
+            <option>2 - 5 Lakh</option>
+            <option>5 - 10 Lakh</option>
+            <option>10 - 20 Lakh</option>
+            <option>Above 20 Lakh</option>
+        </select>
+
+        <h2>Location Details</h2>
+
+        <label>Country:</label>
+        <input type="text" placeholder="Enter country">
+
+        <label>State:</label>
+        <input type="text" placeholder="Enter state">
+
+        <label>City:</label>
+        <input type="text" placeholder="Enter city">
+
+        <h2>Partner Preferences</h2>
+
+        <label>Preferred Age Range:</label>
+        <input type="text" placeholder="Example: 24 - 30">
+
+        <label>Preferred Education:</label>
+        <input type="text" placeholder="Enter preferred education">
+
+        <label>About Yourself:</label>
+        <textarea rows="5" placeholder="Write something about yourself..."></textarea>
+
+        <br>
+
+        <input type="checkbox" style="width:auto;" required>
+        I agree to the Terms and Conditions.
+
+        <br>
+
+        <button type="submit">Register Now</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>© 2026 Shadi.com | All Rights Reserved</p>
+    <p>Making Beautiful Relationships ❤️</p>
+</footer>
+
+</body>
+</html>

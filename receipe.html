@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gujarati Food Corner</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background: #fff9f0;
+            color: #443126;
+        }
+
+        header {
+            background: #702c20;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin: 5px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 17px;
+            color: #ffe1b1;
+        }
+
+        nav {
+            background: #e9ae55;
+            padding: 16px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #54271c;
+            font-weight: bold;
+            margin: 0 18px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        marquee {
+            background: #fff0d4;
+            color: #9a401f;
+            padding: 13px;
+            font-weight: bold;
+            font-size: 17px;
+        }
+
+        .hero {
+            background: linear-gradient(
+                rgba(48, 24, 12, 0.65),
+                rgba(48, 24, 12, 0.65)
+            ),
+            url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1400");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 110px 20px;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            line-height: 1.7;
+        }
+
+        .hero a {
+            display: inline-block;
+            background: #e9ae55;
+            color: #54271c;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 40px 25px 15px;
+        }
+
+        .intro h2 {
+            color: #87351f;
+            font-size: 32px;
+        }
+
+        .intro p {
+            max-width: 850px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        .recipe-heading {
+            text-align: center;
+            color: #87351f;
+            font-size: 30px;
+            margin: 40px 0 20px;
+        }
+
+        .recipe {
+            background: white;
+            max-width: 1100px;
+            margin: 30px auto;
+            display: flex;
+            flex-wrap: wrap;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(90, 50, 20, 0.13);
+        }
+
+        .recipe img {
+            width: 42%;
+            min-height: 420px;
+            object-fit: cover;
+        }
+
+        .details {
+            width: 58%;
+            padding: 28px;
+        }
+
+        .details h2 {
+            color: #87351f;
+            font-size: 28px;
+        }
+
+        .details h3 {
+            color: #c08329;
+            margin-top: 20px;
+        }
+
+        .details p, .details li {
+            line-height: 1.7;
+        }
+
+        .details ul, .details ol {
+            padding-left: 22px;
+        }
+
+        .special {
+            background: #f8ead6;
+            text-align: center;
+            padding: 45px 20px;
+            margin-top: 45px;
+        }
+
+        .special h2 {
+            color: #87351f;
+            font-size: 30px;
+        }
+
+        .special p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        footer {
+            background: #702c20;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            line-height: 1.8;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        @media(max-width: 700px) {
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+
+            .recipe img, .details {
+                width: 100%;
+            }
+
+            .recipe img {
+                min-height: 250px;
+                height: 250px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <h1>GUJARATI FOOD CORNER</h1>
+    <p>♥ The Authentic Taste of Gujarat ♥</p>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#recipes">Recipes</a>
+    <a href="#dhokla">Dhokla</a>
+    <a href="#thepla">Thepla</a>
+    <a href="#undhiyu">Undhiyu</a>
+</nav>
+
+<!-- MARQUEE -->
+
+<marquee>
+    Welcome to Gujarati Food Corner!
+    Discover Traditional Recipes • Cook With Love • Enjoy Every Bite!
+</marquee>
+
+<!-- HERO SECTION -->
+
+<div class="hero" id="home">
+
+    <h2>A Taste of Gujarat</h2>
+
+    <p>
+        Explore the delicious world of Gujarati cuisine.
+        From soft Dhokla to delicious Undhiyu,
+        discover recipes that bring happiness to every meal.
+    </p>
+
+    <a href="#recipes">Explore Recipes</a>
+
+</div>
+
+<!-- INTRODUCTION -->
+
+<div class="intro">
+
+    <h2>Welcome Food Lovers!</h2>
+
+    <p>
+        Gujarati food is famous for its unique combination
+        of sweet, spicy, salty and sour flavours. It represents
+        the rich culture and traditions of Gujarat. From
+        traditional breakfast dishes to special festive meals,
+        every recipe has its own taste and importance.
+        Our website brings you some of the most loved Gujarati
+        dishes with their ingredients and easy preparation
+        methods. Explore these recipes and bring the authentic
+        taste of Gujarat into your kitchen.
+    </p>
+
+</div>
+
+<!-- RECIPES -->
+
+<h2 class="recipe-heading" id="recipes">
+    Our Traditional Recipes
+</h2>
+
+<!-- DHOKLA -->
+
+<div class="recipe" id="dhokla">
+
+    <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Khaman_Dhokla_2021.jpg"
+    alt="Fresh Gujarati Khaman Dhokla">
+
+    <div class="details">
+
+        <h2>01. Khaman Dhokla</h2>
+
+        <p>
+            Khaman Dhokla is a famous Gujarati snack.
+            It is soft, fluffy and bright yellow in colour.
+            It is prepared using gram flour and served
+            with green chutney. It is perfect for breakfast
+            and evening snacks.
+        </p>
+
+        <h3>Ingredients</h3>
+
+        <ul>
+            <li>1 cup gram flour (Besan)</li>
+            <li>1/2 cup water</li>
+            <li>1 spoon lemon juice</li>
+            <li>1 spoon sugar</li>
+            <li>Salt as required</li>
+            <li>Eno fruit salt</li>
+            <li>Mustard seeds and curry leaves</li>
+        </ul>
+
+        <h3>Preparation Method</h3>
+
+        <ol>
+            <li>Mix gram flour, water, lemon juice and spices.</li>
+            <li>Add Eno and mix gently.</li>
+            <li>Pour the batter into a greased plate.</li>
+            <li>Steam for 15 to 20 minutes.</li>
+            <li>Prepare tempering with mustard seeds and curry leaves.</li>
+            <li>Pour the tempering over dhokla and serve.</li>
+        </ol>
+
+    </div>
+
+</div>
+
+<!-- THEPLA -->
+
+<div class="recipe" id="thepla">
+
+    <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Thepala.JPG"
+    alt="Gujarati Methi Thepla">
+
+    <div class="details">
+
+        <h2>02. Methi Thepla</h2>
+
+        <p>
+            Methi Thepla is a popular Gujarati flatbread
+            prepared with wheat flour, fresh fenugreek leaves
+            and Indian spices. It is commonly enjoyed with
+            curd, pickle and tea. It is also a favourite
+            travel food of Gujarati families.
+        </p>
+
+        <h3>Ingredients</h3>
+
+        <ul>
+            <li>2 cups wheat flour</li>
+            <li>1/2 cup gram flour</li>
+            <li>1 cup chopped methi leaves</li>
+            <li>Turmeric powder</li>
+            <li>Red chilli powder</li>
+            <li>Salt as required</li>
+            <li>Curd and oil</li>
+        </ul>
+
+        <h3>Preparation Method</h3>
+
+        <ol>
+            <li>Mix wheat flour and gram flour in a bowl.</li>
+            <li>Add chopped methi leaves and spices.</li>
+            <li>Add curd and water to prepare soft dough.</li>
+            <li>Make small balls and roll them into circles.</li>
+            <li>Cook on a hot tawa using little oil.</li>
+            <li>Serve hot with curd and pickle.</li>
+        </ol>
+
+    </div>
+
+</div>
+
+<!-- UNDHIYU -->
+
+<div class="recipe" id="undhiyu">
+
+    <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Undhiyu.jpg"
+    alt="Traditional Gujarati Undhiyu">
+
+    <div class="details">
+
+        <h2>03. Gujarati Undhiyu</h2>
+
+        <p>
+            Undhiyu is a traditional Gujarati mixed vegetable
+            dish. It is especially popular during winter and
+            the festival of Uttarayan. It contains seasonal
+            vegetables, special spices and methi muthiyas.
+            It tastes delicious with puri and jalebi.
+        </p>
+
+        <h3>Ingredients</h3>
+
+        <ul>
+            <li>1 cup purple yam</li>
+            <li>1 cup potatoes</li>
+            <li>1 cup brinjal</li>
+            <li>Green beans</li>
+            <li>Raw banana</li>
+            <li>Ginger and green chilli paste</li>
+            <li>Coconut, coriander and spices</li>
+        </ul>
+
+        <h3>Preparation Method</h3>
+
+        <ol>
+            <li>Wash and cut all the vegetables.</li>
+            <li>Prepare a mixture of coconut and spices.</li>
+            <li>Mix the masala with the vegetables.</li>
+            <li>Heat oil in a pan and add the vegetables.</li>
+            <li>Add water and cook until vegetables become soft.</li>
+            <li>Garnish with coriander and serve hot.</li>
+        </ol>
+
+    </div>
+
+</div>
+
+<!-- SPECIAL SECTION -->
+
+<div class="special">
+
+    <h2>♥ The Love of Gujarati Food ♥</h2>
+
+    <p>
+        Gujarati cuisine is not just about food;
+        it is about culture, tradition and togetherness.
+        Every dish tells a story of our heritage.
+        Whether it is a family dinner, a festival or
+        a simple breakfast, Gujarati food always makes
+        every moment special.
+        Enjoy cooking and sharing delicious food
+        with your loved ones!
+    </p>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>Gujarati Food Corner</h2>
+
+    <p>Bringing Traditional Gujarati Flavours to Your Home.</p>
+
+    <p>Home | Recipes | About Us</p>
+
+    <p>© 2026 Gujarati Food Corner. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
