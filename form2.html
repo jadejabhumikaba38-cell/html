@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #dbeafe, #e9d5ff);
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #312e81;
+        }
+
+        form {
+            background: white;
+            max-width: 650px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px #999;
+        }
+
+        fieldset {
+            border: 2px solid #6366f1;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        legend {
+            color: #4338ca;
+            font-weight: bold;
+            padding: 5px 10px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            width: 48%;
+            background: #4f46e5;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        input[type="reset"] {
+            background: #64748b;
+        }
+
+        input[type="submit"]:hover {
+            background: #312e81;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Student Registration Form</h1>
+
+<form action="#" method="post">
+
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname"
+        placeholder="Enter your full name"
+        minlength="3" maxlength="40" required autofocus>
+
+        <label>Email Address:</label>
+        <input type="email" name="email"
+        placeholder="example@gmail.com" required>
+
+        <label>Password:</label>
+        <input type="password" name="password"
+        minlength="8" maxlength="15" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile"
+        pattern="[0-9]{10}" placeholder="10 digit number"
+        title="Enter a 10 digit mobile number" required>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob"
+        min="1990-01-01" max="2010-12-31" required>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Academic Information</legend>
+
+        <label>Select Course:</label>
+        <select name="course" required>
+            <option value="">--Select Course--</option>
+            <optgroup label="Computer Courses">
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+                <option value="BSc IT">BSc IT</option>
+            </optgroup>
+
+            <optgroup label="Commerce Courses">
+                <option value="BCom">B.Com</option>
+                <option value="MCom">M.Com</option>
+            </optgroup>
+        </select>
+
+        <label>Upload Your Photo:</label>
+        <input type="file" name="photo"
+        accept="image/*">
+
+        <label>Passing Year:</label>
+        <input type="number" name="year"
+        min="2020" max="2030" step="1">
+
+        <label>Preferred Class Time:</label>
+        <input type="time" name="classtime">
+
+        <label>Skills:</label>
+        <input type="text" name="skills"
+        placeholder="HTML, CSS, Java, PHP">
+
+        <label>Address:</label>
+        <textarea name="address" rows="4"
+        placeholder="Enter your address"
+        maxlength="200"></textarea>
+
+    </fieldset>
+
+    <br>
+
+    <input type="checkbox" name="terms" required>
+    I agree to the terms and conditions.
+
+    <br>
+
+    <input type="submit" value="Register Now">
+    <input type="reset" value="Clear Form">
+
+</form>
+
+</body>
+</html>
