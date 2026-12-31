@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML All Tags Practice</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff4ed;
+            margin: 20px;
+            color: #432b2b;
+        }
+
+        header, footer {
+            background-color: #702f42;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #ead2d2;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 12px;
+            color: #702f42;
+            text-decoration: none;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        fieldset {
+            border: 2px solid #702f42;
+            padding: 20px;
+        }
+
+        legend {
+            color: #702f42;
+            font-weight: bold;
+        }
+
+        input, select, textarea, button {
+            padding: 8px;
+            margin: 7px;
+        }
+
+        figure {
+            display: inline-block;
+            text-align: center;
+        }
+
+        figure img {
+            width: 200px;
+            height: 130px;
+            object-fit: cover;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid #702f42;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #ead2d2;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER TAG -->
+<header>
+    <h1>HTML Practice Website</h1>
+    <p>Learning HTML Tags</p>
+</header>
+
+<!-- NAVIGATION TAG -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#form">Registration</a>
+    <a href="#media">Media</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#table">Table</a>
+</nav>
+
+<!-- MARQUEE TAG -->
+<marquee direction="left">
+    Welcome to My HTML Practice Website!
+</marquee>
+
+<!-- SECTION TAG -->
+<section id="home">
+
+    <h2>Introduction</h2>
+
+    <p>
+        HTML stands for HyperText Markup Language.
+        It is used to create web pages.
+    </p>
+
+    <h3>Text Formatting Tags</h3>
+
+    <b>Bold Text</b><br>
+    <strong>Important Text</strong><br>
+    <i>Italic Text</i><br>
+    <em>Emphasized Text</em><br>
+    <u>Underlined Text</u><br>
+    <mark>Highlighted Text</mark><br>
+    <small>Small Text</small><br>
+    <del>Deleted Text</del><br>
+    <ins>Inserted Text</ins><br>
+    H<sub>2</sub>O<br>
+    X<sup>2</sup><br>
+
+    <hr>
+
+    <h3>List Tags</h3>
+
+    <h4>Ordered List</h4>
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ol>
+
+    <h4>Unordered List</h4>
+    <ul>
+        <li>Python</li>
+        <li>Java</li>
+        <li>PHP</li>
+    </ul>
+
+    <h4>Description List</h4>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Used to create web pages.</dd>
+
+        <dt>CSS</dt>
+        <dd>Used to style web pages.</dd>
+    </dl>
+
+</section>
+
+<!-- FORM AND FIELDSET TAG -->
+<section id="form">
+
+    <h2>Student Registration Form</h2>
+
+    <form action="#" method="post">
+
+        <fieldset>
+
+            <legend>Personal Information</legend>
+
+            <label>Full Name:</label>
+            <input type="text" name="name"
+                   placeholder="Enter your name" required>
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" name="email"
+                   placeholder="Enter email">
+            <br><br>
+
+            <label>Password:</label>
+            <input type="password" name="password">
+            <br><br>
+
+            <label>Mobile Number:</label>
+            <input type="tel" name="mobile"
+                   placeholder="Enter mobile number">
+            <br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob">
+            <br><br>
+
+            <label>Appointment Time:</label>
+            <input type="time" name="time">
+            <br><br>
+
+            <label>Registration Date and Time:</label>
+            <input type="datetime-local" name="datetime">
+            <br><br>
+
+            <label>Month:</label>
+            <input type="month" name="month">
+            <br><br>
+
+            <label>Week:</label>
+            <input type="week" name="week">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <br><br>
+
+            <label>Hobbies:</label>
+            <input type="checkbox" name="hobby" value="Reading"> Reading
+            <input type="checkbox" name="hobby" value="Music"> Music
+            <input type="checkbox" name="hobby" value="Sports"> Sports
+            <br><br>
+
+            <label>Choose Course:</label>
+
+            <select name="course">
+                <option value="">Select Course</option>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+                <option value="BBA">BBA</option>
+                <option value="BCom">B.Com</option>
+            </select>
+
+            <br><br>
+
+            <label>City:</label>
+
+            <input list="cities" name="city"
+                   placeholder="Select your city">
+
+            <datalist id="cities">
+                <option value="Bhavnagar">
+                <option value="Ahmedabad">
+                <option value="Vadodara">
+                <option value="Surat">
+            </datalist>
+
+            <br><br>
+
+            <label>Address:</label><br>
+
+            <textarea rows="4" cols="40"
+                      placeholder="Enter your address"></textarea>
+
+            <br><br>
+
+            <label>Upload Photo:</label>
+            <input type="file" name="photo">
+            <br><br>
+
+            <label>Favourite Colour:</label>
+            <input type="color" name="colour">
+            <br><br>
+
+            <label>Age:</label>
+            <input type="number" min="18" max="60">
+            <br><br>
+
+            <label>Skill Level:</label>
+            <input type="range" min="0" max="100">
+            <br><br>
+
+            <input type="hidden" name="student_id" value="101">
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+
+            <button type="button"
+                    onclick="alert('Hello Student!')">
+                Click Me
+            </button>
+
+        </fieldset>
+
+    </form>
+
+</section>
+
+<!-- TABLE TAG -->
+<section id="table">
+
+    <h2>Student Marks Table</h2>
+
+    <table>
+
+        <caption>Student Result</caption>
+
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Riya</td>
+            <td>HTML</td>
+            <td>85</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Priya</td>
+            <td>CSS</td>
+            <td>90</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- FIGURE TAG -->
+<section id="gallery">
+
+    <h2>Nature Gallery</h2>
+
+    <figure>
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=500"
+             alt="Mountain">
+        <figcaption>Beautiful Mountains</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500"
+             alt="Lake">
+        <figcaption>Beautiful Lake</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500"
+             alt="Forest">
+        <figcaption>Green Forest</figcaption>
+    </figure>
+
+</section>
+
+<!-- AUDIO AND VIDEO TAG -->
+<section id="media">
+
+    <h2>Audio and Video</h2>
+
+    <h3>Audio Tag</h3>
+
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <h3>Video Tag</h3>
+
+    <video width="350" controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+</section>
+
+<!-- DETAILS AND SUMMARY TAG -->
+<section>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+        <summary>What is HTML?</summary>
+        <p>HTML is a markup language used to create web pages.</p>
+    </details>
+
+    <details>
+        <summary>What is CSS?</summary>
+        <p>CSS is used to design and style web pages.</p>
+    </details>
+
+</section>
+
+<!-- PROGRESS AND METER TAG -->
+<section>
+
+    <h2>Progress and Meter</h2>
+
+    <label>Course Completion:</label>
+    <progress value="70" max="100"></progress>
+
+    <br><br>
+
+    <label>Skill Level:</label>
+    <meter value="8" min="0" max="10"></meter>
+
+</section>
+
+<!-- FOOTER TAG -->
+<footer>
+
+    <h3>HTML Practice Website</h3>
+
+    <p>Created for HTML Learning</p>
+
+    <p>&copy; 2026 All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
